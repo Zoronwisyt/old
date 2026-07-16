@@ -1,0 +1,217 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<!--
+Created by ALIGHT MOTION XMLS Rectangle Wipe Generator
+Exported: 6/29/2026, 11:53:24 PM
+-->
+<scene title="Wipe Layers 10x" width="1080" height="1350" exportWidth="1080" exportHeight="1350" bgcolor="#FF000000" totalTime="2500" fps="60" modifiedTime="1782795204631" amver="859" ffver="107" am="com.alightcreative.motion/6.2.53" amplatform="ios" precompose="dynamicResolution" retime="freeze">
+  <bookmark t="0"/>
+  <bookmark t="5000"/>
+  <shape id="10" label="Rectangle 1 Copy 9" startTime="0" endTime="2500" fillType="color" s=".rect">
+    <transform>
+      <location value="540.000000,675.000000,0.000000"/>
+      <scale value="1.000000,1.000000"/>
+    </transform>
+    <fillColor value="#FF64E4DC"/>
+    <effect id="com.alightcreative.effects.wipe2" locallyApplied="true">
+      <property name="start" type="float" value="0.900000"/>
+      <property name="angle" type="float" value="90.000000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.flip3" locallyApplied="true">
+      <property name="axis" type="float" value="90.000000"/>
+      <property name="pivot" type="vec2" value="0.500000,0.500000"/>
+      <property name="angle" type="float">
+        <kf t="0.000000" v="0.000000" />
+        <kf t="1.000000" v="180.000000" e="cubicBezier 0.8362273661295573 0 0.5695606486002605 1" />
+      </property>
+    </effect>
+    <property name="size" type="vec2" value="540.000000,675.000000"/>
+  </shape>
+  <shape id="9" label="Rectangle 1 Copy 8" startTime="0" endTime="2500" fillType="color" s=".rect">
+    <transform>
+      <location value="540.000000,675.000000,0.000000"/>
+      <scale value="1.000000,1.000000"/>
+    </transform>
+    <fillColor value="#FF64E4DC"/>
+    <effect id="com.alightcreative.effects.wipe2" locallyApplied="true">
+      <property name="end" type="float" value="0.900000"/>
+      <property name="start" type="float" value="0.800000"/>
+      <property name="angle" type="float" value="90.000000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.flip3" locallyApplied="true">
+      <property name="axis" type="float" value="90.000000"/>
+      <property name="pivot" type="vec2" value="0.500000,0.500000"/>
+      <property name="angle" type="float">
+        <kf t="0.000000" v="0.000000" />
+        <kf t="0.922222" v="180.000000" e="cubicBezier 0.8362273661295573 0 0.5695606486002605 1" />
+      </property>
+    </effect>
+    <property name="size" type="vec2" value="540.000000,675.000000"/>
+  </shape>
+  <shape id="8" label="Rectangle 1 Copy 7" startTime="0" endTime="2500" fillType="color" s=".rect">
+    <transform>
+      <location value="540.000000,675.000000,0.000000"/>
+      <scale value="1.000000,1.000000"/>
+    </transform>
+    <fillColor value="#FF64E4DC"/>
+    <effect id="com.alightcreative.effects.wipe2" locallyApplied="true">
+      <property name="end" type="float" value="0.800000"/>
+      <property name="start" type="float" value="0.700000"/>
+      <property name="angle" type="float" value="90.000000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.flip3" locallyApplied="true">
+      <property name="axis" type="float" value="90.000000"/>
+      <property name="pivot" type="vec2" value="0.500000,0.500000"/>
+      <property name="angle" type="float">
+        <kf t="0.000000" v="0.000000" />
+        <kf t="0.844444" v="180.000000" e="cubicBezier 0.8362273661295573 0 0.5695606486002605 1" />
+      </property>
+    </effect>
+    <property name="size" type="vec2" value="540.000000,675.000000"/>
+  </shape>
+  <shape id="7" label="Rectangle 1 Copy 6" startTime="0" endTime="2500" fillType="color" s=".rect">
+    <transform>
+      <location value="540.000000,675.000000,0.000000"/>
+      <scale value="1.000000,1.000000"/>
+    </transform>
+    <fillColor value="#FF64E4DC"/>
+    <effect id="com.alightcreative.effects.wipe2" locallyApplied="true">
+      <property name="end" type="float" value="0.700000"/>
+      <property name="start" type="float" value="0.600000"/>
+      <property name="angle" type="float" value="90.000000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.flip3" locallyApplied="true">
+      <property name="axis" type="float" value="90.000000"/>
+      <property name="pivot" type="vec2" value="0.500000,0.500000"/>
+      <property name="angle" type="float">
+        <kf t="0.000000" v="0.000000" />
+        <kf t="0.766667" v="180.000000" e="cubicBezier 0.8362273661295573 0 0.5695606486002605 1" />
+      </property>
+    </effect>
+    <property name="size" type="vec2" value="540.000000,675.000000"/>
+  </shape>
+  <shape id="6" label="Rectangle 1 Copy 5" startTime="0" endTime="2500" fillType="color" s=".rect">
+    <transform>
+      <location value="540.000000,675.000000,0.000000"/>
+      <scale value="1.000000,1.000000"/>
+    </transform>
+    <fillColor value="#FF64E4DC"/>
+    <effect id="com.alightcreative.effects.wipe2" locallyApplied="true">
+      <property name="end" type="float" value="0.600000"/>
+      <property name="start" type="float" value="0.500000"/>
+      <property name="angle" type="float" value="90.000000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.flip3" locallyApplied="true">
+      <property name="axis" type="float" value="90.000000"/>
+      <property name="pivot" type="vec2" value="0.500000,0.500000"/>
+      <property name="angle" type="float">
+        <kf t="0.000000" v="0.000000" />
+        <kf t="0.688889" v="180.000000" e="cubicBezier 0.8362273661295573 0 0.5695606486002605 1" />
+      </property>
+    </effect>
+    <property name="size" type="vec2" value="540.000000,675.000000"/>
+  </shape>
+  <shape id="5" label="Rectangle 1 Copy 4" startTime="0" endTime="2500" fillType="color" s=".rect">
+    <transform>
+      <location value="540.000000,675.000000,0.000000"/>
+      <scale value="1.000000,1.000000"/>
+    </transform>
+    <fillColor value="#FF64E4DC"/>
+    <effect id="com.alightcreative.effects.wipe2" locallyApplied="true">
+      <property name="end" type="float" value="0.500000"/>
+      <property name="start" type="float" value="0.400000"/>
+      <property name="angle" type="float" value="90.000000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.flip3" locallyApplied="true">
+      <property name="axis" type="float" value="90.000000"/>
+      <property name="pivot" type="vec2" value="0.500000,0.500000"/>
+      <property name="angle" type="float">
+        <kf t="0.000000" v="0.000000" />
+        <kf t="0.611111" v="180.000000" e="cubicBezier 0.8362273661295573 0 0.5695606486002605 1" />
+      </property>
+    </effect>
+    <property name="size" type="vec2" value="540.000000,675.000000"/>
+  </shape>
+  <shape id="4" label="Rectangle 1 Copy 3" startTime="0" endTime="2500" fillType="color" s=".rect">
+    <transform>
+      <location value="540.000000,675.000000,0.000000"/>
+      <scale value="1.000000,1.000000"/>
+    </transform>
+    <fillColor value="#FF64E4DC"/>
+    <effect id="com.alightcreative.effects.wipe2" locallyApplied="true">
+      <property name="end" type="float" value="0.400000"/>
+      <property name="start" type="float" value="0.300000"/>
+      <property name="angle" type="float" value="90.000000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.flip3" locallyApplied="true">
+      <property name="axis" type="float" value="90.000000"/>
+      <property name="pivot" type="vec2" value="0.500000,0.500000"/>
+      <property name="angle" type="float">
+        <kf t="0.000000" v="0.000000" />
+        <kf t="0.533333" v="180.000000" e="cubicBezier 0.8362273661295573 0 0.5695606486002605 1" />
+      </property>
+    </effect>
+    <property name="size" type="vec2" value="540.000000,675.000000"/>
+  </shape>
+  <shape id="3" label="Rectangle 1 Copy 2" startTime="0" endTime="2500" fillType="color" s=".rect">
+    <transform>
+      <location value="540.000000,675.000000,0.000000"/>
+      <scale value="1.000000,1.000000"/>
+    </transform>
+    <fillColor value="#FF64E4DC"/>
+    <effect id="com.alightcreative.effects.wipe2" locallyApplied="true">
+      <property name="end" type="float" value="0.300000"/>
+      <property name="start" type="float" value="0.200000"/>
+      <property name="angle" type="float" value="90.000000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.flip3" locallyApplied="true">
+      <property name="axis" type="float" value="90.000000"/>
+      <property name="pivot" type="vec2" value="0.500000,0.500000"/>
+      <property name="angle" type="float">
+        <kf t="0.000000" v="0.000000" />
+        <kf t="0.455556" v="180.000000" e="cubicBezier 0.8362273661295573 0 0.5695606486002605 1" />
+      </property>
+    </effect>
+    <property name="size" type="vec2" value="540.000000,675.000000"/>
+  </shape>
+  <shape id="2" label="Rectangle 1 Copy" startTime="0" endTime="2500" fillType="color" s=".rect">
+    <transform>
+      <location value="540.000000,675.000000,0.000000"/>
+      <scale value="1.000000,1.000000"/>
+    </transform>
+    <fillColor value="#FF64E4DC"/>
+    <effect id="com.alightcreative.effects.wipe2" locallyApplied="true">
+      <property name="end" type="float" value="0.200000"/>
+      <property name="start" type="float" value="0.100000"/>
+      <property name="angle" type="float" value="90.000000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.flip3" locallyApplied="true">
+      <property name="axis" type="float" value="90.000000"/>
+      <property name="pivot" type="vec2" value="0.500000,0.500000"/>
+      <property name="angle" type="float">
+        <kf t="0.000000" v="0.000000" />
+        <kf t="0.377778" v="180.000000" e="cubicBezier 0.8362273661295573 0 0.5695606486002605 1" />
+      </property>
+    </effect>
+    <property name="size" type="vec2" value="540.000000,675.000000"/>
+  </shape>
+  <shape id="1" label="Rectangle 1" startTime="0" endTime="2500" fillType="color" s=".rect">
+    <transform>
+      <location value="540.000000,675.000000,0.000000"/>
+      <scale value="1.000000,1.000000"/>
+    </transform>
+    <fillColor value="#FF64E4DC"/>
+    <effect id="com.alightcreative.effects.wipe2" locallyApplied="true">
+      <property name="end" type="float" value="0.100000"/>
+      <property name="angle" type="float" value="90.000000"/>
+    </effect>
+    <effect id="com.alightcreative.effects.flip3" locallyApplied="true">
+      <property name="axis" type="float" value="90.000000"/>
+      <property name="pivot" type="vec2" value="0.500000,0.500000"/>
+      <property name="angle" type="float">
+        <kf t="0.000000" v="0.000000" />
+        <kf t="0.300000" v="180.000000" e="cubicBezier 0.8362273661295573 0 0.5695606486002605 1" />
+      </property>
+    </effect>
+    <property name="size" type="vec2" value="540.000000,675.000000"/>
+  </shape>
+</scene>
